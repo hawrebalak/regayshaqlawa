@@ -1,0 +1,229 @@
+@font-face {
+  font-family: 'kurd'; /* Give your custom font a name */
+  src: url('../font/arial.woff');
+  font-display: block;
+}
+
+.header {
+    font-family: 'kurd';
+    color:rgb(233, 191, 7);
+    font-size: 42px;
+    animation-name: color-change;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+    direction: rtl;
+}
+
+.header td{
+    text-align: center;
+    width: 100vw;
+    border-collapse: collapse;
+}
+
+
+.table_footer{
+    font-family: 'kurd';
+    color:rgb(233, 191, 7);
+    font-size: 22px;
+    animation-name: color-change;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+    direction: rtl;
+}
+
+.table_footer td{
+    text-align: center;
+    width: 100vw;
+    border-collapse: collapse;
+}
+
+
+@keyframes color-change
+{
+    from{color: black;}
+    to {color:rgb(233, 191, 7)}
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    height: 100vh;
+    margin: 0;
+}
+
+form.login {
+  width: 80vw;
+  height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  overflow: auto;
+}
+
+.login_table{
+    border-collapse: collapse;
+    margin: auto;
+    width: 100%;
+    height: 50vh;
+}
+
+.login_table td{
+    border: 0px solid black;
+    direction: rtl;
+}
+
+.logo{
+    width: 300px;
+    object-fit: contain;
+    text-align: center;
+    max-width: 100%;
+}
+
+.login{
+    background-color: rgb(236, 234, 240);
+    text-align: center;
+    border: 3px solid rgb(107,160,249);
+    border-radius: 50px;
+    padding: 60px 0px 6vw 0px;
+    max-width: 60vw;
+    margin: auto;
+    max-width: 100%;
+}
+
+.button-icon {
+        width: 50px;
+        transition: 0.3s;
+        padding: 20px;
+}
+
+.icon-container {
+    height: 100px; /* Set a fixed width for the td */
+    text-align: center; /* Center the icons within the td */
+    max-width: 100%;
+}
+
+.wrong_credentials_text{
+    font-family: 'kurd';
+    font-size: 22px;
+    color: darkred;
+    
+}
+
+.reset-password-button {
+    /* Add your styles here */
+    display: block;
+    margin: auto;
+    padding: 10px 20px; /* Adjust the padding as needed */
+    background-color: #3498db; /* Add your desired background color */
+    color: #fff; /* Add your desired text color */
+    border: none;
+    border-radius: 5px; /* Add border radius for a rounded look */
+    cursor: pointer;
+    font-size: 12px;
+    font-family: 'kurd';
+}
+
+.reset-password-button:hover {
+    background-color: #2980b9; /* Change the background color on hover */
+}
+
+#login-button
+{
+    background-color: transparent;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    color: rgb(68,68,68);
+    margin: 20px;
+    border: 1px solid rgb(107,160,249);
+    font-size: 17px;
+    border-radius: 10px;
+    width: 200px;
+    text-align: center;
+    box-shadow: 0px 0px 10px 2px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.2s;
+    cursor: pointer;
+
+}
+
+.inputs{
+    padding: 5px;
+    font-size: 19px;
+}
+
+
+#username{
+    font-size: 19px;
+    width: 200px;
+    margin-top: 0%;
+    border: 1px solid rgb(107,160,249);
+    border-radius: 5px;
+    cursor: pointer;
+    direction: ltr;
+}
+
+#password{
+    font-size: 19px;
+    width: 200px;
+    border: 1px solid rgb(107,160,249);
+    border-radius: 5px;
+    cursor: pointer;
+    direction: ltr;
+}
+
+#username:hover
+{
+background-color: rgb(236, 234, 240);
+transition: 0.5s;
+}
+
+#password:hover
+{
+background-color: rgb(236, 234, 240);
+transition: 0.5s;
+}
+
+
+
+label{
+    font-size: 17px;
+    font-family: verdana;
+}
+
+#login-button:link{
+
+}
+#login-button:visited{
+
+}
+
+#login-button:hover{
+    background-color: rgb(107,160,249);
+    color: white;
+    border: 1px solid white;
+}
+
+.footer {
+    background: rgb(236, 234, 240);
+    padding: 0.5vw;
+    text-align: center;
+    width: 100vw;
+    border-top: 1px solid rgb(107,160,249);
+    border-bottom: 1px solid rgb(107,160,249);}
+
+
+.eye-icon {
+    cursor: pointer;
+    position: absolute;
+    border-radius: 10px;
+    color: rgba(0, 0, 0, 0.5);
+  }
+  
+  .eye-icon:hover{
+      color: black;
+  }
+  

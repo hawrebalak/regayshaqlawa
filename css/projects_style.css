@@ -1,0 +1,156 @@
+@font-face {
+  font-family: 'kurd'; /* Give your custom font a name */
+  src: url('../font/arial.woff');
+  font-display: block;
+}
+
+body{
+   font-family: 'kurd'; 
+}
+
+.header {
+font-family: 'kurd';
+font-size: 17px;
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+color:rgb(233, 191, 7);
+animation-name: color-change;
+animation-duration: 4s;
+animation-iteration-count: infinite;
+animation-direction: alternate;
+}
+
+.navbar {
+  font-family: 'kurd';
+  font-size: 22px;
+  background: rgb(236, 234, 240);
+  border-style: solid;
+  border-width: 1.5px 1.5px 0px 1.5px;
+  border-radius: 15px 15px 0px 0px ;
+  border-color: rgb(107,160,249);
+  list-style: none;
+  margin: auto;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 20px;
+  position: sticky;
+  top: 0;
+}
+
+.navbar a{
+    font-size: 22px;
+    font-family: 'kurd';
+    text-decoration: none;
+    border: 1px solid rgb(107,160,249);
+    border-radius:15px;
+    padding: 15px 15px 15px 15px ;
+    width: 200px;
+    color: black;
+    box-sizing: border-box;
+    transition: background 0.2s , color 0.2s;
+}
+
+a:hover {
+    background: white;
+    color: green;
+    border: 1px solid rgb(107,160,249);
+    border-radius: 15px;
+    transition: 0.3s;
+    box-shadow: 0px 0px 10px 1px rgba(0,0,0,0.2);
+}
+
+.projects_table{
+    border-color: rgb(107,160,249);
+    width: 100%;
+    font-family: 'kurd';
+    font-size: 22px;
+    text-align: center;
+    border-radius: 0px 0px 15px 15px;
+    padding: 20px 0 20px 0;
+    white-space: nowrap;
+    background: rgb(236, 234, 240);
+    border-style: dashed solid solid solid;
+    border-width: 1.5px;
+    height: 300px;
+    
+}
+.projects_table input[type="text"],.projects_table input[type="date"]{
+    border: 2px solid black;
+    font-family: 'kurd';
+    font-size: 22px;
+    border-radius: 20px;
+    text-align: center;
+    height: 40px;
+    width: 300px;
+    margin-top: 20px;
+    cursor: pointer;
+    margin: 10px;
+}
+
+.projects_table td{
+    border: 0px solid black;
+    width: 100px;
+    padding: 10px;
+}
+
+.projects_table input:hover, .projects_table select:hover, .projects_table date:hover {
+    background-color: #feffed;
+    border-color: blue;
+    cursor: pointer;
+}
+
+.projects_table input:focus, .projects_table date:focus {
+    background-color: #feffed;
+}
+
+textarea{
+    margin: 20px 5px 20px 5px;
+    width: 1000px; 
+    height: 30px;
+    resize: none;
+    border: 2px solid black;
+    font-family: 'kurd';
+    font-size: 21px;
+    border-radius: 20px;
+    text-align: right;
+    padding:10px;
+    cursor: pointer;
+}
+
+select {
+    border: 2px solid black;
+    font-family: 'kurd';
+    font-size: 22px;
+    border-radius: 20px;
+    text-align: center;
+    height: 40px;
+    width: 300px;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+textarea:hover {
+    background-color: #feffed;
+    border-color: blue;
+    cursor: pointer;
+}
+
+textarea:focus {
+    background-color: #feffed;
+}
+
+.span_input_title{
+    font-family: 'kurd';
+    font-size: 27px;
+    color: darkblue;
+}
+
+
+@keyframes color-change
+{
+    from{color: black;}
+    to {color:rgb(233, 191, 7)}
+}

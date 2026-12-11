@@ -1,0 +1,635 @@
+@font-face {
+  font-family: 'kurd'; /* Give your custom font a name */
+  src: url('../font/arial.woff');
+  font-display: block;
+}
+
+body{
+   font-family: 'kurd'; 
+}
+
+.header {
+font-family: 'kurd';
+font-size: 17px;
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+color:rgb(233, 191, 7);
+animation-name: color-change;
+animation-duration: 4s;
+animation-iteration-count: infinite;
+animation-direction: alternate;
+}
+
+.navbar {
+  font-family: 'kurd';
+  font-size: 22px;
+  background: rgb(236, 234, 240);
+  border-style: solid;
+  border-width: 1.5px 1.5px 0px 1.5px;
+  border-radius: 15px 15px 0px 0px ;
+  border-color: rgb(107,160,249);
+  list-style: none;
+  margin: auto;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 20px;
+  position: sticky;
+  top: 0;
+}
+
+.navbar a{
+    font-size: 22px;
+    font-family: 'kurd';
+    text-decoration: none;
+    border: 1px solid rgb(107,160,249);
+    border-radius:15px;
+    padding: 5px 15px;
+    width: 200px;
+    color: black;
+    box-sizing: border-box;
+    transition: background 0.2s , color 0.2s;
+}
+
+a:hover {
+    background: white;
+    color: green;
+    border: 1px solid rgb(107,160,249);
+    border-radius: 15px;
+    transition: 0.3s;
+    box-shadow: 0px 0px 10px 1px rgba(0,0,0,0.2);
+}
+
+.receive_receipt_table{
+    border-color: rgb(107,160,249);
+    width: 100%;
+    font-family: 'kurd';
+    font-size: 22px;
+    text-align: center;
+    border-radius: 0px 0px 15px 15px;
+    padding: 20px 0 20px 0;
+    white-space: nowrap;
+    background: rgb(236, 234, 240);
+    border-style: dashed solid solid solid;
+    border-width: 1.5px;
+    
+}
+.receive_receipt_table input[type="text"], .receive_receipt_table input[type="date"]{
+    border: 1.5px solid black;
+    border-radius: 20px;
+    font-family: 'kurd';
+    font-size: 19px;
+    text-align: center;
+    margin: 5px;
+    width: 18vw;
+    cursor: pointer;
+}
+
+.receive_receipt_table td{
+    border: 0px solid black;
+    width: 100px;
+}
+
+.receive_receipt_table input:hover, .receive_receipt_table select:hover {
+    background-color: #feffed;
+    border-color: blue;
+    cursor: pointer;
+}
+
+.receive_receipt_table input:focus, .receive_receipt_table select:focus {
+    background-color: #feffed;
+}
+
+.give_receipt_table{
+    border-color: rgb(107,160,249);
+    width: 100%;
+    font-family: 'kurd';
+    font-size: 22px;
+    text-align: center;
+    border-radius: 0px 0px 15px 15px;
+    padding: 20px 0 20px 0;
+    white-space: nowrap;
+    background: rgb(236, 234, 240);
+    border-style: dashed solid solid solid;
+    border-width: 1.5px;
+    
+}
+.give_receipt_table input[type="text"]{
+    border: 1.5px solid black;
+    border-radius: 20px;
+    font-family: 'kurd';
+    font-size: 16px;
+    text-align: center;
+    padding: 5px 0 5px 0;
+    margin: 5px;
+    width: 18vw;
+    cursor: pointer;
+}
+
+.give_receipt_table input[type="date"]{
+    border: 1.5px solid black;
+    border-radius: 20px;
+    font-family: 'kurd';
+    font-size: 20px;
+    text-align: center;
+    padding: 5px 0 5px 0;
+    margin: 5px;
+    width: 18vw;
+    cursor: pointer;
+}
+
+.give_receipt_table td{
+    border: 0px solid black;
+    width: 100px;
+}
+
+.give_receipt_table input:hover, .give_receipt_table select:hover {
+    background-color: #feffed;
+    border-color: blue;
+    cursor: pointer;
+}
+
+.give_receipt_table input:focus, .give_receipt_table select:focus {
+    background-color: #feffed;
+}
+
+.expenses_table{
+    border-color: rgb(107,160,249);
+    width: 100%;
+    font-family: 'kurd';
+    font-size: 22px;
+    text-align: center;
+    border-radius: 0px 0px 15px 15px;
+    padding: 20px 0 20px 0;
+    white-space: nowrap;
+    background: rgb(236, 234, 240);
+    border-style: dashed solid solid solid;
+    border-width: 1.5px;
+    
+}
+.expenses_table input[type="text"], .expenses_table input[type="date"]{
+    border: 1.5px solid black;
+    border-radius: 20px;
+    font-family: 'kurd';
+    font-size: 18px;
+    text-align: center;
+    margin: 5px;
+    width: 18vw;
+    cursor: pointer;
+}
+
+.expenses_table td{
+    border: 0px solid black;
+    width: 100px;
+}
+
+.expenses_table input:hover, .expenses_table select:hover, .expenses_table date:hover {
+    background-color: #feffed;
+    border-color: blue;
+    cursor: pointer;
+}
+
+.expenses_table input:focus, .expenses_table date:focus {
+    background-color: #feffed;
+}
+
+
+textarea{
+    width: 80vw; 
+    height: 40px;
+    resize: none;
+    border: 2px solid black;
+    font-family: 'kurd';
+    font-size: 20px;
+    border-radius: 20px;
+    text-align: right;
+    padding:10px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+select {
+    border: 2px solid black;
+    font-family: 'kurd';
+    font-size: 19px;
+    border-radius: 20px;
+    text-align: center;
+    width: 18vw;
+    cursor: pointer;
+}
+
+textarea:hover {
+    background-color: #feffed;
+    border-color: blue;
+    cursor: pointer;
+}
+
+textarea:focus {
+    background-color: #feffed;
+}
+
+.receipt_show{
+    border: 1px solid black;
+    width: 794px;
+    height: 530px;
+    margin: 0 auto;
+    background-image: url('../special/receipt_template.png'); /* Replace 'path/to/your/image.jpg' with the actual path to your image file */
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+
+
+.receipt_show_table{
+    float: none;
+    margin: 0 auto;
+    border-collapse: collapse;
+    font-family: 'kurd';
+    font-weight: bold;
+    font-size: 17px;
+    clear:right;
+    width: 794px;
+    height: 530px;
+}
+
+.expenses_show_table{
+    float: none;
+    margin: 0 auto;
+    border-collapse: collapse;
+    font-family: 'kurd';
+    font-weight: bold;
+    font-size: 17px;
+    clear:right;
+    width: 794px;
+    height: 530px;
+}
+
+.receipt_show_table td{
+    border: 0px solid black;
+}
+
+.dashed_line{
+    border-bottom: 1px solid black;
+}
+
+.dotted_line{
+    border-bottom: 1px dashed black;
+}
+
+.r_type{
+    text-align: right;
+    font-family: 'kurd';
+    font-size: 15px;
+}
+
+.r_branch{
+    text-align: center;
+    font-family: 'kurd';
+    font-size: 15px;
+    color:darkred;
+}
+
+.r_name{
+    text-align: right;
+    font-family: 'kurd';
+    font-size: 15px;
+}
+
+.r_receipt_number{
+    text-align: center;
+    font-family: 'kurd';
+    font-size: 15px;
+}
+
+.r_date{
+    text-align: center;
+    font-family: 'kurd';
+    font-size: 15px;
+}
+
+.r_amount{
+    text-align: right;
+    font-family: 'kurd';
+    font-size: 15px;
+}
+
+.r_cause{
+    text-align: right;
+    font-family: 'kurd';
+    font-size: 15px;
+}
+
+.r_note{
+    text-align: right;
+    font-family: 'kurd';
+    font-size: 15px;
+    overflow-wrap: break-word;
+    word-wrap: break-word;
+}
+
+
+.r_receiver_name{
+    text-align: right;
+    font-family: 'kurd';
+    font-size: 15px;
+}
+
+.span_number{
+    font-family: 'kurd';
+    font-size: 22px;
+    font-weight: normal;
+}
+
+.span_input_title{
+    font-family: 'kurd';
+    font-size: 20px;
+    color: red;
+}
+
+
+
+.add_employee_table{
+    border-color: rgb(107,160,249);
+    width: 100%;
+    font-family: 'kurd';
+    font-size: 22px;
+    text-align: center;
+    border-radius: 0px 0px 15px 15px;
+    padding: 20px 0 20px 0;
+    white-space: nowrap;
+    background: rgb(236, 234, 240);
+    border-style: dashed solid solid solid;
+    border-width: 1.5px;
+    
+}
+
+.add_employee_table span, .edit_user_table span {
+    font-family: 'kurd';
+    font-size: 20px;
+    color: darkred;
+}
+
+.add_employee_table input[type="text"]{
+    border: 1.5px solid black;
+    border-radius: 20px;
+    font-family: 'kurd';
+    font-size: 18px;
+    text-align: center;
+    padding: 5px 0 5px 0;
+    margin: 5px;
+    width: 300px;
+    cursor: pointer;
+}
+
+.add_employee_table td{
+    border: 0px solid black;
+    width: 100px;
+}
+
+.add_employee_table input:hover, .add_employee_table select:hover {
+    background-color: #feffed;
+    border-color: blue;
+    cursor: pointer;
+}
+
+.add_employee_table input:focus, .add_employee_table select:focus {
+    background-color: #feffed;
+}
+
+.information_button{
+    font-size: 17px;
+    font-family: 'kurd';
+    border: 1px solid rgb(107,160,249);
+    border-radius:15px;
+    padding: 5px;
+    color: green;
+    transition: background 0.2s , color 0.2s;
+    margin: 5px;
+}
+
+.information_button:hover{
+    background: white;
+    color: green;
+    border: 1px solid rgb(107,160,249);
+    border-radius: 15px;
+    transition: 0.3s;
+    box-shadow: 0px 0px 10px 1px rgba(0,0,0,0.2);
+}
+
+
+.edit_user_table{
+    border-color: rgb(107,160,249);
+    width: 100%;
+    font-family: 'kurd';
+    font-size: 22px;
+    text-align: center;
+    border-radius: 0px 0px 15px 15px;
+    padding: 20px 0 20px 0;
+    white-space: nowrap;
+    background: rgb(236, 234, 240);
+    border-style: dashed solid solid solid;
+    border-width: 1.5px;
+    
+}
+
+.edit_user_table input[type="text"]{
+    border: 1.5px solid black;
+    border-radius: 20px;
+    font-family: 'kurd';
+    font-size: 18px;
+    text-align: center;
+    padding: 5px 0 5px 0;
+    margin: 5px;
+    width: 300px;
+    cursor: pointer;
+}
+
+.edit_user_table td{
+    border: 0px solid black;
+    width: 100px;
+}
+
+.edit_usertable input:hover, .edit_user_table select:hover {
+    background-color: #feffed;
+    border-color: blue;
+    cursor: pointer;
+}
+
+.edit_user_table input:focus, .edit_user_table select:focus {
+    background-color: #feffed;
+}
+
+.custom-upload-btn {
+        display: inline-block;
+        padding: 0px 15px;
+        cursor: pointer;
+        color: black;
+        background-color: #d9dafc;
+        border: 2px solid black;
+        border-radius: 20px;
+        font-size: 22px;
+        transition: background-color 0.3s;
+    }
+
+    .custom-upload-btn:hover {
+        background-color: #d9fcdb;
+    }
+
+    #photo {
+        display: none; /* Hide the default file input */
+    }
+
+    #file-info {
+        margin-top: 10px;
+        font-size: 13px;
+        color: #7a0101; /* Green color for success */
+    }
+
+    #file-error {
+        margin-top: 10px;
+        font-size: 13px;
+        color: #7a0101; /* Red color for error */
+    }
+
+.button-text {
+        display: inline-block;
+    }
+
+.button-icon {
+        width: 30px;
+        float: right;
+        padding: 5px;
+}
+
+@keyframes color-change
+{
+    from{color: black;}
+    to {color:rgb(233, 191, 7)}
+}
+
+
+
+
+  @supports (-webkit-appearance: none) or (-moz-appearance: none) {
+    .checkbox-wrapper-14 input[type=checkbox] {
+      --active: #275EFE;
+      --active-inner: #fff;
+      --focus: 2px rgba(39, 94, 254, .3);
+      --border: #BBC1E1;
+      --border-hover: #275EFE;
+      --background: #fff;
+      --disabled: #F6F8FF;
+      --disabled-inner: #E1E6F9;
+      -webkit-appearance: none;
+      -moz-appearance: none;
+      height: 21px;
+      outline: none;
+      display: inline-block;
+      vertical-align: top;
+      position: relative;
+      margin: 10px;
+      cursor: pointer;
+      border: 1px solid var(--bc, var(--border));
+      background: var(--b, var(--background));
+      transition: background 0.3s, border-color 0.3s, box-shadow 0.2s;
+    }
+    .checkbox-wrapper-14 input[type=checkbox]:after {
+      content: "";
+      display: block;
+      left: 0;
+      top: 0;
+      position: absolute;
+      transition: transform var(--d-t, 0.3s) var(--d-t-e, ease), opacity var(--d-o, 0.2s);
+    }
+    .checkbox-wrapper-14 input[type=checkbox]:checked {
+      --b: var(--active);
+      --bc: var(--active);
+      --d-o: .3s;
+      --d-t: .6s;
+      --d-t-e: cubic-bezier(.2, .85, .32, 1.2);
+    }
+    .checkbox-wrapper-14 input[type=checkbox]:disabled {
+      --b: var(--disabled);
+      cursor: not-allowed;
+      opacity: 0.9;
+    }
+    .checkbox-wrapper-14 input[type=checkbox]:disabled:checked {
+      --b: var(--disabled-inner);
+      --bc: var(--border);
+    }
+    .checkbox-wrapper-14 input[type=checkbox]:disabled + label {
+      cursor: not-allowed;
+    }
+    .checkbox-wrapper-14 input[type=checkbox]:hover:not(:checked):not(:disabled) {
+      --bc: var(--border-hover);
+    }
+    .checkbox-wrapper-14 input[type=checkbox]:focus {
+      box-shadow: 0 0 0 var(--focus);
+    }
+    .checkbox-wrapper-14 input[type=checkbox]:not(.switch) {
+      width: 21px;
+    }
+    .checkbox-wrapper-14 input[type=checkbox]:not(.switch):after {
+      opacity: var(--o, 0);
+    }
+    .checkbox-wrapper-14 input[type=checkbox]:not(.switch):checked {
+      --o: 1;
+    }
+    .checkbox-wrapper-14 input[type=checkbox] + label {
+      display: inline-block;
+      vertical-align: middle;
+      cursor: pointer;
+      margin-left: 4px;
+    }
+
+    .checkbox-wrapper-14 input[type=checkbox]:not(.switch) {
+      border-radius: 7px;
+    }
+    .checkbox-wrapper-14 input[type=checkbox]:not(.switch):after {
+      width: 5px;
+      height: 9px;
+      border: 2px solid var(--active-inner);
+      border-top: 0;
+      border-left: 0;
+      left: 7px;
+      top: 4px;
+      transform: rotate(var(--r, 20deg));
+    }
+    .checkbox-wrapper-14 input[type=checkbox]:not(.switch):checked {
+      --r: 43deg;
+    }
+    .checkbox-wrapper-14 input[type=checkbox].switch {
+      width: 38px;
+      border-radius: 11px;
+    }
+    .checkbox-wrapper-14 input[type=checkbox].switch:after {
+      left: 2px;
+      top: 2px;
+      border-radius: 50%;
+      width: 17px;
+      height: 17px;
+      background: var(--ab, var(--border));
+      transform: translateX(var(--x, 0));
+    }
+    .checkbox-wrapper-14 input[type=checkbox].switch:checked {
+      --ab: var(--active-inner);
+      --x: 17px;
+    }
+    .checkbox-wrapper-14 input[type=checkbox].switch:disabled:not(:checked):after {
+      opacity: 0.6;
+    }
+  }
+
+  .checkbox-wrapper-14 * {
+    box-sizing: inherit;
+  }
+  .checkbox-wrapper-14 *:before,
+  .checkbox-wrapper-14 *:after {
+    box-sizing: inherit;
+  }
+  
+  
+ 
+

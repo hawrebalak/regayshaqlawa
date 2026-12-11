@@ -1,0 +1,322 @@
+@font-face {
+  font-family: 'kurd'; /* Give your custom font a name */
+  src: url('../font/arial.woff');
+  font-display: block;
+}
+
+@font-face {
+  font-family: 'contract'; /* Give your custom font a name */
+  src: url('../font/contract.woff');
+  font-display: block;
+}
+
+body{
+   font-family: 'kurd'; 
+}
+
+.header {
+font-family: 'kurd';
+font-size: 17px;
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+color:rgb(233, 191, 7);
+animation-name: color-change;
+animation-duration: 4s;
+animation-iteration-count: infinite;
+animation-direction: alternate;
+}
+
+.navbar {
+  font-family: 'kurd';
+  font-size: 22px;
+  background: rgb(236, 234, 240);
+  border-style: solid;
+  border-width: 1.5px 1.5px 0px 1.5px;
+  border-radius: 15px 15px 0px 0px ;
+  border-color: rgb(107,160,249);
+  list-style: none;
+  margin: auto;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 20px;
+  position: sticky;
+  top: 0;
+}
+
+.navbar a{
+    font-size: 22px;
+    font-family: 'kurd';
+    text-decoration: none;
+    border: 1px solid rgb(107,160,249);
+    border-radius:15px;
+    padding: 5px 15px;
+    width: 200px;
+    color: black;
+    box-sizing: border-box;
+    transition: background 0.2s , color 0.2s;
+}
+
+.navbar a:hover {
+    background: white;
+    color: green;
+    border: 1px solid rgb(107,160,249);
+    border-radius: 15px;
+    transition: 0.3s;
+    box-shadow: 0px 0px 10px 1px rgba(0,0,0,0.2);
+}
+
+.rent_contract_table{
+    border-color: rgb(107,160,249);
+    width: 100%;
+    font-family: 'kurd';
+    font-size: 22px;
+    text-align: center;
+    border-radius: 0px 0px 15px 15px;
+    padding: 20px 0 20px 0;
+    white-space: nowrap;
+    background: rgb(236, 234, 240);
+    border-style: dashed solid solid solid;
+    border-width: 1.5px;
+}
+
+.rent_contract_table td{
+    border: 0px solid black;
+}
+
+.rent_contract_table input{
+     border: 1.5px solid black;
+    border-radius: 20px;
+    font-family: 'kurd';
+    font-size: 19px;
+    text-align: center;
+    margin: 5px;
+    width: 18vw;
+    cursor: pointer;
+}
+
+.rent_contract_table input[type="date"] {
+    border: 2px solid black;
+    font-family: 'kurd';
+    font-size: 19px;
+    border-radius: 20px;
+    text-align: center;
+    width: 15vw;
+    cursor: pointer;
+}
+
+.rent_contract_table .paid {
+    width: 210px ;
+}
+
+.rent_contract_table .paid_month{
+    width: 180px;
+}
+
+
+
+.rent_contract_table input:hover {
+    background-color: #feffed;
+    border-color: blue;
+    cursor: pointer;
+}
+
+.rent_contract_table input:focus {
+    background-color: #feffed;
+}
+
+.span_input_title{
+    font-family: 'kurd';
+    font-size: 17px;
+    color: red;
+}
+
+.money_type select, .type select, .pay_frequency select{
+   border: 2px solid black;
+    border-radius: 20px;
+    font-family: 'kurd';
+    font-size: 17px;
+    text-align: center;
+    font-weight: bold;
+    margin: 5px;
+    color: red;
+    width: 18vw;
+    cursor: pointer;
+}
+
+.note textarea{
+    width: 75vw; 
+    resize: none;
+    border: 2px solid black;
+    font-family: 'kurd';
+    font-size: 20px;
+    border-radius: 20px;
+    text-align: right;
+    padding: 10px;
+    cursor: pointer;
+}
+
+
+
+
+.contract_show{
+    border: 1px solid black;
+    width: 794px;
+    margin: 0 auto;
+    white-space: normal;
+    word-wrap: break-word;
+}
+
+
+.contract_show td{
+    white-space: normal;
+    word-wrap: break-word;
+    word-break: break-word;
+}
+
+.contract_header{
+    float: none;
+    margin: 0 auto;
+    border-collapse: collapse;
+    font-family: 'kurd';
+    font-weight: bold;
+    font-size: 18px;
+    clear:right;
+}
+
+.contract_text{
+    float: right;
+    clear: right;
+    border-collapse: collapse;
+    font-family: 'contract';
+    font-weight: bold;
+    font-size: 20px;
+    text-align:right;
+    border-top: 2px dashed black;
+}
+
+.contract_signature{
+    float: right;
+    clear: right;
+    border-collapse: collapse;
+    font-family: 'kurd';
+    font-size: 18px;
+    text-align:right;
+    padding:0;
+    margin-top: 150px;
+}
+
+.contract_show th, .contract_show td, .contract_show p{
+    border: 0px solid black;
+    padding: 10px 0 10px 0;
+}
+
+.c_title{
+    text-align:center;
+    font-size: 30px;
+    font-family: 'kurd';
+    color: blue;
+    width:100%;
+}
+.c_branch, .c_landlord_name, .c_tenant_name, .c_location, .c_condition, .c_start_date{
+   width: 494px;
+   text-align: right;
+}
+
+
+.contract_show .c_tenant_name{
+    padding-bottom: 40px;
+}
+
+
+.c_contract_number, .c_date, .c_area, .c_realestate_number, .c_end_date{
+    width: 300px;
+    text-align: right;
+}
+
+
+
+.c_start_date, .c_end_date{
+    font-size: 17px;
+    color: darkgreen;
+}
+
+
+
+.c_branch{
+    color: darkred;
+}
+
+.contract_text_title{
+    font-size: 18px;
+    font-family: 'contract';
+    color: darkblue;
+    text-align: right;
+}
+
+
+.contract_numbering_text{
+    color: red;
+}
+
+
+.contract_signature {
+  float: none;
+  margin: 0 auto;
+}
+.contract_signature .landlord_name_signature{
+    text-align: right;
+    font-weight: bold;
+    font-size: 18px;
+    font-family: 'kurd';
+    width: 397px;
+    padding-top: 200px;
+}
+
+.contract_signature .tenant_name_signature{
+    text-align: right;
+    font-weight: bold;
+    font-size: 18px;
+    font-family: 'kurd';
+    width: 397px;
+    padding-top: 200px;
+}
+
+
+.c_contractor_name_value{
+    text-align: center;
+    font-weight: bold;
+    font-size: 18px;
+    font-family: 'kurd';
+    padding-top: 50px;
+}
+
+.contractor_name_value, .contractor_phone_number{
+    text-align: center;
+    font-weight: bold;
+    font-size: 18px;
+    font-family: 'kurd';
+}
+
+.span_number{
+    font-family: 'kurd';
+    font-size: 20px;
+    font-weight: normal;
+}
+
+
+
+
+
+
+
+
+
+
+@keyframes color-change
+{
+    from{color: black;}
+    to {color:rgb(233, 191, 7)}
+}

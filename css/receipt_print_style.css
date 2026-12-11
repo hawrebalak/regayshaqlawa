@@ -1,0 +1,227 @@
+@font-face {
+  font-family: 'kurd'; /* Give your custom font a name */
+  src: url('../font/arial.woff');
+  font-display: block;
+}
+
+body{
+   font-family: 'kurd'; 
+}
+
+.nav {
+    position: sticky;
+    top: 0;
+}
+
+.navbar {
+    font-family: 'kurd';
+    font-size: 22px;
+    background: rgb(236, 234, 240);
+    border-style: solid;
+    border-width: 1.5px 1.5px 1.5px 1.5px;
+    border-radius: 15px 15px 0px 0px ;
+    border-color: rgb(107,160,249);
+    list-style: none;
+    margin: auto;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 20px;
+}
+
+.navbar button {
+    font-family: 'kurd';
+    color: black;
+    text-decoration: none;
+    font-size: 22px;
+    border: 1px solid rgb(107,160,249);
+    border-radius:15px;
+    padding: 15px 0 15px 0;
+    width: 200px;
+    background-color: transparent;
+}
+
+.navbar a {
+    display: flex;
+    justify-content: center;
+    font-family: 'kurd';
+    color: black;
+    text-decoration: none;
+    font-size: 22px;
+    border: 1px solid rgb(107,160,249);
+    border-radius:15px;
+    padding: 15px 0 15px 0;
+    width: 200px;
+    background-color: transparent;
+}
+
+a:hover, button:hover {
+    background: white;
+    color: green;
+    border: 1px solid rgb(107,160,249);
+    border-radius: 15px;
+    transition: 0.3s;
+    box-shadow: 0px 0px 10px 1px rgba(0,0,0,0.2);
+}
+
+.hidden {
+    display: none;
+}
+
+.dropdown:hover .dropdown-content {
+      display: block;
+}
+
+.dropdown-content {
+      display: none;
+      position: absolute;
+      background: rgb(236, 234, 240);
+      box-shadow: 0px 0px 10px 1px rgba(0,0,0,0.2);
+      z-index: 1;
+      border-radius: 15px;
+      width: 200px;
+}
+
+
+.receipt_show{
+    border: 0px solid black;
+    width: 794px;
+    margin: 0 auto;
+}
+
+.receipt_show_table1{
+    float: none;
+    border-collapse: collapse;
+    border: 1px solid black;
+    font-family: 'kurd';
+    font-weight: bold;
+    font-size: 17px;
+    clear:right;
+    width: 794px;
+    height: 530px;
+    margin: 0 auto;
+    background-image: url('../special/receipt_template.png'); /* Replace 'path/to/your/image.jpg' with the actual path to your image file */
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+
+.receipt_show_table2{
+    margin-top: 80px;
+    border-collapse: collapse;
+    border: 1px solid black;
+    font-family: 'kurd';
+    font-weight: bold;
+    font-size: 17px;
+    clear:right;
+    width: 794px;
+    height: 530px;
+    background-image: url('../special/receipt_template.png'); /* Replace 'path/to/your/image.jpg' with the actual path to your image file */
+    background-repeat: no-repeat;
+    background-size: contain;
+
+}
+
+.receipt_show_table1 td{
+    border: 0px solid black;
+}
+
+
+.dashed_line{
+    border-bottom: 1px solid black;
+}
+
+.dotted_line{
+    border-bottom: 1px dashed black;
+}
+
+.r_type{
+    text-align: right;
+    font-family: 'kurd';
+    font-size: 15px;
+}
+
+.r_branch{
+    text-align: center;
+    font-family: 'kurd';
+    font-size: 15px;
+    color:darkred;
+}
+
+.r_name{
+    text-align: right;
+    font-family: 'kurd';
+    font-size: 15px;
+}
+
+.r_receipt_number{
+    text-align: center;
+    font-family: 'kurd';
+    font-size: 15px;
+}
+
+.r_date{
+    text-align: center;
+    font-family: 'kurd';
+    font-size: 15px;
+}
+
+.r_amount{
+    text-align: right;
+    font-family: 'kurd';
+    font-size: 15px;
+}
+
+.r_cause{
+    text-align: right;
+    vertical-align: top;
+    font-family: 'kurd';
+    font-size: 15px;
+}
+
+.r_note{
+    text-align: right;
+    vertical-align: top;
+    font-family: 'kurd';
+    font-size: 15px;
+    overflow-wrap: break-word;
+    word-wrap: break-word;
+}
+
+
+.r_receiver_name{
+    text-align: right;
+    font-family: 'kurd';
+    font-size: 15px;
+}
+
+.r_giver_name{
+    text-align: right;
+    font-family: 'kurd';
+    font-size: 15px;
+}
+
+.span_number{
+    font-family: 'kurd';
+    font-size: 22px;
+    font-weight: normal;
+}
+
+
+
+
+@media print {
+ 
+.nav{
+    display: none;
+}
+
+.receipt_show_table1, .receipt_show_table2{
+    border: 0;
+}
+
+body{
+    margin:0;
+    padding:0;
+}
+}

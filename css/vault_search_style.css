@@ -1,0 +1,306 @@
+@font-face {
+  font-family: 'kurd'; /* Give your custom font a name */
+  src: url('../font/arial.woff');
+  font-display: block;
+}
+
+body{
+   font-family: 'kurd'; 
+}
+
+/* admin_sell_contract_search CSS -----------------------------------------------------------------------------    */
+.search_container {
+    width:100%;
+    position: sticky;
+    top: 0;
+}
+
+.search_container input[type="text"],input[type="date"], select  {
+    border: 1.5px solid black;
+    border-radius: 15px;
+    transition: border-color 0.3s ease;
+    width: 80%;
+    font-size: 17px;
+    font-family: 'kurd';
+    cursor: pointer;
+    text-align: center;
+    margin: 5px;
+    background-color: #feffde;
+}
+
+.search_container input[type="text"]:hover, select:hover,  .search-container input[type="text"]:focus {
+    background: white;
+    border: 1.5px solid rgb(107,160,249);
+    border-radius: 15px;
+    transition: 0.3s;
+    box-shadow: 0px 0px 10px 1px rgba(0,0,0,0.2);
+}
+
+.search_container input[type="submit"] {
+    font-family: 'kurd';
+    font-weight: normal;
+    font-size: 22px;
+    text-decoration: none;
+    background-color: rgb(236, 234, 240);
+    color: darkgreen;
+    border: 1.5px solid rgb(107,160,249);
+    border-radius: 15px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    width: 150px;
+}
+        
+.search_table_input a{
+    font-family: 'kurd';
+    font-weight: normal;
+    font-size: 22px;
+    text-decoration: none;
+    background-color: rgb(236, 234, 240);
+    color: red;
+    border: 1.5px solid rgb(107,160,249);
+    border-radius: 15px;
+    cursor: pointer;
+    padding: 5px 15px;
+    transition: background-color 0.3s ease;
+}
+        
+.search_container input[type="submit"]:hover{
+    background: white;
+    color: green;
+    border: 1.5px solid rgb(107,160,249);
+    border-radius: 15px;
+    transition: 0.3s;
+    box-shadow: 0px 0px 10px 1px rgba(0,0,0,0.2);
+}
+
+.back_button:hover{
+    background: white;
+    color: green;
+    border: 1.5px solid rgb(107,160,249);
+    border-radius: 15px;
+    transition: 0.3s;
+    box-shadow: 0px 0px 10px 1px rgba(0,0,0,0.2);
+}
+
+
+.search_container table{
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+    color: rgb(107,160,249);;
+    border: 1.5px solid rgb(107,160,249);
+    font-size: 19px;
+    font-weight: bold;
+    font-family: 'kurd';
+    text-align: center;
+}
+
+.search_container td{
+     width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+    color: black;
+    background: rgb(236, 234, 240);
+    border: 1.5px solid rgb(107,160,249);
+    font-size: 19px;
+    font-weight: bold;
+    font-family: 'kurd';
+    text-align: center;
+}
+
+
+.search_container form{
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+    color: black;
+    font-size: 19px;
+    font-weight: bold;
+    font-family: 'kurd';
+    text-align: center;
+}
+
+
+.search_table_header td{
+    border : 0px solid black ;
+    font-size: 17px;
+    font-family: 'kurd';
+}
+
+.search_table_result{
+    overflow: auto;
+}
+
+.search_table_result table{
+    text-align: center;
+    border: 1px solid black;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+.search_table_result td{
+    font-size: 17px;
+    font-family: 'kurd';
+    white-space: nowrap;
+    overflow: auto;
+    max-width: 300px;
+    border: 1px solid black;
+    
+}
+
+.search_table_result th {
+    background-color: #f2f2f2;
+    white-space: nowrap;
+    overflow: auto;
+    text-align: center;
+    font-size: 15px;
+    border: 1px solid black;
+    font-family: 'kurd';
+    max-width: 300px;
+}
+
+.search_result_p {
+    font-size: 22px;
+    font-family: 'kurd';
+    text-align: center;
+    border: 1px solid rgb(107,160,249);
+    border-radius: 25px;
+    color: darkred;
+    background-color: rgb(236, 234, 240);;
+}
+
+tr{
+    border: 2px solid black;
+}
+
+
+
+.user_search_table_result{
+    overflow: auto;
+}
+
+.user_search_table_result table{
+    text-align: center;
+    border: 1px solid black;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+.user_search_table_result td{
+    font-size: 17px;
+    font-family: 'kurd';
+    white-space: nowrap;
+    overflow: auto;
+    max-width: 400px;
+    border: 1px solid black;
+    
+}
+
+.user_search_table_result th {
+    background-color: #f2f2f2;
+    white-space: nowrap;
+    overflow: auto;
+    text-align: center;
+    font-size: 15px;
+    border: 1px solid black;
+    font-family: 'kurd';
+    width: 100vw;
+}
+
+.user_search_result_p {
+    font-size: 22px;
+    font-family: 'kurd';
+    text-align: center;
+    border: 1px solid rgb(107,160,249);
+    border-radius: 25px;
+    color: darkred;
+    background-color: rgb(236, 234, 240);;
+}
+
+
+
+.search_table_result {
+    position: relative;
+    height: calc(100vh - 220px);; /* Set the desired height for the table */
+    overflow: auto;
+  }
+
+.search_table_result thead th {
+    position: sticky;
+    top: 0;
+    background-color: #f9f9f9;
+  }
+
+.user_search_table_result {
+    position: relative;
+    height: calc(100vh - 220px); /* Set the desired height for the table */
+    overflow: auto;
+  }
+
+.user_search_table_result thead th {
+    position: sticky;
+    top: 0;
+    background-color: #f9f9f9;
+  }
+
+.totals table{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.totals table th{
+    border: 2px solid black;
+    font-size: 17px;
+    font-family: 'kurd';
+    text-align: center;
+}
+
+.totals table td{
+    border: 2px solid black;
+    font-size: 17px;
+    font-family: 'kurd';
+    text-align: center;
+}
+
+
+
+
+
+.archive_button {
+    background-color: #f0f0f0;
+    color: black;
+    text-decoration: none;
+    border-radius: 10px;
+    transition: background-color 0.3s ease;
+    font-size: 17px;
+    font-family: 'kurd';
+}
+
+.archive_button:hover {
+    background-color: lightgreen;
+    color: black;
+    cursor:pointer;
+}
+
+.transfer_button {
+    color: black;
+    text-decoration: none;
+    border-radius: 10px;
+    transition: background-color 0.3s ease;
+    font-size: 17px;
+    font-family: 'kurd';
+    
+}
+
+.transfer_button:hover {
+    background-color: #78de93;
+    color: white;
+    cursor:pointer;
+}
+
+.transfer-row {
+    background-color: #ff545a;
+}
+
+
+

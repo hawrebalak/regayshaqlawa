@@ -1,0 +1,271 @@
+@font-face {
+  font-family: 'kurd'; /* Give your custom font a name */
+  src: url('../font/arial.woff');
+  font-display: block;
+}
+
+body{
+   font-family: 'kurd'; 
+}
+
+
+.search_container {
+    display: flex;
+    align-items: center;
+    width:100%;
+    position: sticky;
+    top: 0;
+}
+
+.search_container input[type="text"],input[type="date"], select  {
+    border: 1.5px solid black;
+    border-radius: 15px;
+    transition: border-color 0.3s ease;
+    width: 80%;
+    font-size: 17px;
+    font-family: 'kurd';
+    cursor: pointer;
+    text-align: center;
+    margin: 5px;
+    background-color: #feffde;
+}
+
+.search_container input[type="text"]:hover,  .search-container input[type="text"]:focus {
+    background: white;
+    border: 1.5px solid rgb(107,160,249);
+    border-radius: 15px;
+    transition: 0.3s;
+    box-shadow: 0px 0px 10px 1px rgba(0,0,0,0.2);
+}
+
+.search_container input[type="submit"] {
+    font-family: 'kurd';
+    font-weight: normal;
+    font-size: 22px;
+    text-decoration: none;
+    background-color: rgb(236, 234, 240);
+    color: darkgreen;
+    border: 1.5px solid rgb(107,160,249);
+    border-radius: 15px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    width: 150px;
+}
+        
+.search_table_input a{
+    font-family: 'kurd';
+    font-weight: normal;
+    font-size: 22px;
+    text-decoration: none;
+    background-color: rgb(236, 234, 240);
+    color: red;
+    border: 1.5px solid rgb(107,160,249);
+    border-radius: 15px;
+    cursor: pointer;
+    padding: 5px 15px;
+    transition: background-color 0.3s ease;
+}
+
+
+        
+.search_container input[type="submit"]:hover{
+    background: white;
+    color: green;
+    border: 1.5px solid rgb(107,160,249);
+    border-radius: 15px;
+    transition: 0.3s;
+    box-shadow: 0px 0px 10px 1px rgba(0,0,0,0.2);
+}
+
+.back_button:hover{
+    background: white;
+    color: green;
+    border: 1.5px solid rgb(107,160,249);
+    border-radius: 15px;
+    transition: 0.3s;
+    box-shadow: 0px 0px 10px 1px rgba(0,0,0,0.2);
+}
+
+
+.search_container table{
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+    color: rgb(107,160,249);;
+    border: 1.5px solid rgb(107,160,249);
+    font-size: 19px;
+    font-weight: bold;
+    font-family: 'kurd';
+    text-align: center;
+}
+
+.search_container td{
+     width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+    color: black;
+    background: rgb(236, 234, 240);
+    border: 1.5px solid rgb(107,160,249);
+    
+    font-size: 19px;
+    font-weight: bold;
+    font-family: 'kurd';
+    text-align: center;
+}
+
+
+.search_container form{
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+    color: black;
+    font-size: 19px;
+    font-weight: bold;
+    font-family: 'kurd';
+    text-align: center;
+}
+
+.search_table_header td{
+    border : 0px solid black ;
+    padding: 16px ;
+    font-size: 17px;
+    font-family: 'kurd';
+}
+
+tr{
+    border: 2px solid black;
+}
+
+.print_button {
+    display: inline-block;
+    padding: 5px 10px;
+    background-color: #007bff;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 10px;
+    transition: background-color 0.3s ease;
+    font-size: 17px;
+    width: 100px;
+    
+}
+
+.print_button:hover {
+    background-color: #0056b3;
+    cursor:pointer;
+}
+
+.search_table_result{
+    position: relative;
+    height: calc(100vh - 100px); /* Set the desired height for the table */
+    overflow: auto;
+}
+
+.search_table_result table{
+    text-align: center;
+    border: 1px solid black;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+.search_table_result td{
+    font-size: 17px;
+    font-family: 'kurd';
+    white-space: nowrap;
+    overflow: auto;
+    padding: 5px;
+    max-width: 300px;
+    border: 1px solid black;
+    
+}
+
+.search_table_result th {
+    background-color: #f2f2f2;
+    white-space: nowrap;
+    overflow: auto;
+    text-align: center;
+    font-size: 15px;
+    border: 1px solid black;
+    font-family: 'kurd';
+    width: 100vw;
+    padding: 5px;
+}
+
+.search_result_p {
+    font-size: 22px;
+    font-family: 'kurd';
+    text-align: center;
+    border: 1px solid rgb(107,160,249);
+    border-radius: 25px;
+    color: darkred;
+    background-color: rgb(236, 234, 240);;
+    padding: 10px;
+}
+
+.search_table_result thead th {
+    position: sticky;
+    top: 0;
+    background-color: #f9f9f9;
+}
+
+.edit_button {
+  background-color: #c2fbd7;
+  border-radius: 100px;
+  box-shadow: rgba(44, 187, 99, .2) 0 -25px 18px -14px inset,rgba(44, 187, 99, .15) 0 1px 2px,rgba(44, 187, 99, .15) 0 2px 4px,rgba(44, 187, 99, .15) 0 4px 8px,rgba(44, 187, 99, .15) 0 8px 16px,rgba(44, 187, 99, .15) 0 16px 32px;
+  color: green;
+  cursor: pointer;
+  display: inline-block;
+  font-family: CerebriSans-Regular,-apple-system,system-ui,Roboto,sans-serif;
+  padding: 7px 20px;
+  text-align: center;
+  text-decoration: none;
+  transition: all 250ms;
+  border: 0;
+  font-size: 13px;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+}
+
+.edit_button:hover {
+  box-shadow: rgba(44,187,99,.35) 0 -25px 18px -14px inset,rgba(44,187,99,.25) 0 1px 2px,rgba(44,187,99,.25) 0 2px 4px,rgba(44,187,99,.25) 0 4px 8px,rgba(44,187,99,.25) 0 8px 16px,rgba(44,187,99,.25) 0 16px 32px;
+  transform: scale(1.05) rotate(-1deg);
+}
+
+
+.export_button img{
+    width: 30px;
+    height: 30px;
+    transition: all 0.3s ease;
+}
+
+.export_button img:hover{
+    transform: scale(1.5);
+    
+}
+
+.export_button a{
+    border: none;
+    background-color: transparent;
+}
+
+.delete_button {
+    padding: 5px 10px;
+    background-color: #f0f0f0;
+    color: black;
+    text-decoration: none;
+    border-radius: 10px;
+    transition: background-color 0.3s ease;
+    font-size: 17px;
+    font-family: 'kurd';
+}
+
+.delete_button:hover {
+    background-color: #fc3239;
+    color: white;
+    cursor:pointer;
+}
+
+.deleted-row {
+    background-color: #ff545a;
+}
+

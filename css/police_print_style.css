@@ -1,0 +1,170 @@
+@font-face {
+  font-family: 'kurd'; /* Give your custom font a name */
+  src: url('../font/arial.woff');
+  font-display: block;
+}
+
+body{
+   font-family: 'kurd'; 
+}
+
+.nav{
+    position: sticky;
+    top: 0;
+}
+
+
+.navbar {
+    font-family: 'kurd';
+    font-size: 22px;
+    background: rgb(236, 234, 240);
+    border-style: solid;
+    border-width: 1.5px 1.5px 1.5px 1.5px;
+    border-radius: 15px 15px 0px 0px ;
+    border-color: rgb(107,160,249);
+    list-style: none;
+    margin: auto;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 20px;
+}
+
+.navbar button {
+    font-family: 'kurd';
+    color: black;
+    text-decoration: none;
+    font-size: 22px;
+    border: 1px solid rgb(107,160,249);
+    border-radius:15px;
+    padding: 15px 0 15px 0;
+    width: 200px;
+    background-color: transparent;
+}
+
+.navbar a {
+    display: flex;
+    justify-content: center;
+    font-family: 'kurd';
+    color: black;
+    text-decoration: none;
+    font-size: 22px;
+    border: 1px solid rgb(107,160,249);
+    border-radius:15px;
+    padding: 15px 0 15px 0;
+    width: 200px;
+    background-color: transparent;
+}
+
+a:hover, button:hover {
+    background: white;
+    color: green;
+    border: 1px solid rgb(107,160,249);
+    border-radius: 15px;
+    transition: 0.3s;
+    box-shadow: 0px 0px 10px 1px rgba(0,0,0,0.2);
+}
+
+.hidden {
+    display: none;
+}
+
+
+.dropdown:hover .dropdown-content {
+      display: block;
+    }
+
+.dropdown-content {
+      display: none;
+      position: absolute;
+      background-color: rgb(222, 255, 254);
+      min-width: 160px;
+      box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+      z-index: 1;
+      border-radius: 15px;
+    }
+
+.contract_show{
+    border: 1px solid black;
+    width: 900px;
+    margin: 0 auto;
+    white-space: normal;
+    word-wrap: break-word;
+    background-image: url('../special/police_template.png'); /* Replace 'path/to/your/image.jpg' with the actual path to your image file */
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 1300px;
+}
+
+
+.contract_show td{
+    white-space: normal;
+    word-wrap: break-word;
+    word-break: break-word;
+}
+
+.contract_header{
+    float: none;
+    margin: 0 auto;
+    border-collapse: collapse;
+    font-family: 'kurd';
+    font-weight: bold;
+    font-size: 15px;
+    clear:right;
+}
+
+.contract_text{
+    float: right;
+    clear: right;
+    border-collapse: collapse;
+    font-family: 'kurd';
+    font-weight: bold;
+    font-size: 15px;
+    text-align:right;
+    border-top: 2px dashed black;
+}
+
+
+.contract_show th, .contract_show td, .contract_show p{
+    border: 0px solid black;
+    padding: 10px 0 10px 0;
+}
+
+.contract_header{
+    width: 100%;
+}
+
+.dashed{
+    border-bottom: 1px dashed black;
+}
+
+span {
+    border-bottom: 1px dotted black;
+}
+
+
+@media print {
+ 
+.nav{
+    display: none;
+}
+
+
+.contract_show{
+    border: 0px solid black;
+}
+    
+table {
+    table-layout: fixed;
+    border-collapse: collapse;
+}
+
+.contract_text tr {
+    page-break-inside: avoid;
+}
+ 
+body {
+    padding: 0;
+    margin: 0;
+  }
+}

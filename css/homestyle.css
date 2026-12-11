@@ -1,0 +1,236 @@
+@font-face {
+  font-family: 'kurd'; /* Give your custom font a name */
+  src: url('../font/arial.woff');
+  font-display: block;
+}
+
+body{
+   font-family: 'kurd'; 
+}
+
+
+.header {
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+font-family: 'kurd';
+color:rgb(233, 191, 7);
+font-size: 30px;
+animation-name: color-change;
+animation-duration: 4s;
+animation-iteration-count: infinite;
+animation-direction: alternate;
+direction: rtl;
+width: 100%;
+}
+
+.header td{
+    text-align: center;
+    border-radius: 20px;
+    width: 100vw;
+    padding: 10px;
+    border-collapse: collapse;
+}
+
+.logo {
+    position: absolute;
+    width: 90px;
+    top: 20;
+    right: 150px;
+}
+
+.navbar {
+  font-size: 20px;
+  background: rgb(245, 245, 245);
+  border-style: solid;
+  border-width: 1.5px 1.5px 0px 1.5px;
+  border-radius: 15px 15px 0px 0px ;
+  border-color: rgb(107,160,249);
+  list-style: none;
+  margin: auto;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.navbar_anchor{
+    font-size: 20px;
+    text-decoration: none;
+    border: 1px solid rgb(107,160,249);
+    border-radius:15px;
+    padding: 5px 15px;
+    width: 200px;
+    color: black;
+    box-sizing: border-box;
+    transition: background 0.2s , color 0.2s;
+}
+
+.navbar_anchor:hover{
+    background: white;
+    color: green;
+    border: 1px solid rgb(107,160,249);
+    border-radius: 15px;
+    transition: 0.3s;
+    box-shadow: 0px 0px 10px 1px rgba(0,0,0,0.2);
+}
+
+.content td{
+    padding: 50px 10px 50px 10px;
+}
+
+.content {
+  font-size: 20px;
+  background: rgb(255, 255, 255);
+  border-style: dashed solid solid solid;
+  border-width: 1.5px;
+  border-color: rgb(107,160,249);
+  border-radius: 0px 0px 15px 15px;
+  list-style: none;
+  display: flex;
+  flex-direction: row-reverse;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  flex-basis: 10px;
+  padding: 10px;
+  height: 700px; /* Set the desired height for the table */
+  font-family: 'kurd';
+}
+
+.content button{
+    font-size: 20px;
+    text-decoration: none;
+    border: 1px solid rgb(107,160,249);
+    border-radius: 15px;
+    padding: 5px;
+    width: 20vw;
+    color: black;
+    box-sizing: border-box;
+    background: rgb(236, 234, 240);
+    transition: background 0.2s, color 0.2s;
+    font-family: 'kurd';
+    display: flex;
+    align-items: center;
+    justify-content: center؛
+}
+
+.content a{
+    font-size: 20px;
+    text-decoration: none;
+    border: 1px solid rgb(107,160,249);
+    background-color: rgb(236, 234, 245);
+    border-radius: 15px;
+    text-align: center;
+    padding: 10px;
+    width: 20vw;
+    color: black;
+    box-sizing: border-box;
+    box-shadow: 0px 0px 5px rgba(0,0,0,0.2);
+    transition: background 0.2s, color 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.content button:hover {
+  background: white;
+  color: green;
+  border: 1px solid rgb(107,160,249);
+  border-radius: 15px;
+
+}
+
+.content a:hover {
+  background: white;
+  color: green;
+  border: 1px solid rgb(107,160,249);
+  border-radius: 15px;
+}
+
+
+.button:hover .button_content {
+    flex-direction: column;
+    display: flex;
+}
+
+.button_content {
+    display: none;
+    position: absolute;
+    z-index: 1;
+    border-radius: 15px;
+    text-align: center;
+    animation-name: fadeIn;
+    animation-duration: 0.3s;
+    animation-fill-mode: both;
+    animation-timing-function: ease-in-out;
+    background: rgb(255, 255, 255);
+}
+
+.navbar img{
+    width: 30px;
+    transition: all 0.3s ease;
+    border: none;
+}
+
+.navbar img:hover{
+    transform: scale(1.2);
+    
+}
+
+.footer {
+    background: rgb(236, 234, 240);
+    padding: 5px;
+    text-align: center;
+    width: 100%;
+}
+
+.insights{
+    text-align: center;
+    color: darkred;
+    border: 1px dashed black;
+    border-radius: 10px;
+    font-size: 20px;
+    background-color: #e8feff;
+}
+
+.insights span{
+    text-align: center;
+    color: black;
+    font-size: 25px;
+}
+
+.insights-row td{
+    padding: 0;
+    margin: 0;
+}
+
+
+@keyframes color-change
+{
+    from{color: black;}
+    to {color:rgb(233, 191, 7)}
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+
+
+
+.button-text {
+        min-width: 15vw; /* Adjust the width as needed */
+        display: inline-block;
+    }
+
+.button-icon {
+        width: 30px;
+        float: right;
+        padding: 5px;
+    }
+

@@ -1,0 +1,174 @@
+@font-face {
+  font-family: 'kurd'; /* Give your custom font a name */
+  src: url('../font/arial.woff');
+  font-display: block;
+}
+
+body{
+   font-family: 'kurd'; 
+}
+
+.header {
+font-family: 'kurd';
+font-size: 17px;
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+color:rgb(233, 191, 7);
+animation-name: color-change;
+animation-duration: 4s;
+animation-iteration-count: infinite;
+animation-direction: alternate;
+}
+
+.navbar {
+  font-family: 'kurd';
+  font-size: 22px;
+  background: rgb(236, 234, 240);
+  border-style: solid;
+  border-width: 1.5px 1.5px 0px 1.5px;
+  border-radius: 15px 15px 0px 0px ;
+  border-color: rgb(107,160,249);
+  list-style: none;
+  margin: auto;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 20px;
+  position: sticky;
+  top: 0;
+}
+
+.navbar a{
+    font-size: 22px;
+    font-family: 'kurd';
+    text-decoration: none;
+    border: 1px solid rgb(107,160,249);
+    border-radius:15px;
+    padding: 5px 15px;
+    width: 200px;
+    color: black;
+    box-sizing: border-box;
+    transition: background 0.2s , color 0.2s;
+}
+
+a:hover {
+    background: white;
+    color: green;
+    border: 1px solid rgb(107,160,249);
+    border-radius: 15px;
+    transition: 0.3s;
+    box-shadow: 0px 0px 10px 1px rgba(0,0,0,0.2);
+}
+
+.rent_system_table{
+    border-color: rgb(107,160,249);
+    width: 100%;
+    font-family: 'kurd';
+    font-size: 22px;
+    text-align: center;
+    border-radius: 0px 0px 15px 15px;
+    padding: 20px 0 20px 0;
+    white-space: nowrap;
+    background: rgb(236, 234, 240);
+    border-style: dashed solid solid solid;
+    border-width: 1.5px;
+}
+
+.rent_system_table td{
+    border: 0px solid black;
+}
+
+.rent_system_table input{
+     border: 1.5px solid black;
+    border-radius: 20px;
+    font-family: 'kurd';
+    font-size: 18px;
+    text-align: center;
+    margin: 5px;
+    width: 25vw;
+    cursor: pointer;
+}
+
+
+
+.rent_system_table input:hover {
+    background-color: #feffed;
+    border-color: blue;
+    cursor: pointer;
+}
+
+.rent_system_table input:focus {
+    background-color: #feffed;
+}
+
+.money_type select, .pay_frequency select, .sms select{
+    border: 2px solid black;
+    border-radius: 20px;
+    font-family: 'kurd';
+    font-size: 17px;
+    text-align: center;
+    font-weight: bold;
+    margin: 5px;
+    color: red;
+    width: 25vw;
+    cursor: pointer;
+}
+
+
+
+
+.renew_tenant_table{
+    border-color: rgb(107,160,249);
+    width: 100%;
+    font-family: 'kurd';
+    font-size: 22px;
+    text-align: center;
+    border-radius: 0px 0px 15px 15px;
+    padding: 20px 0 20px 0;
+    white-space: nowrap;
+    background: rgb(236, 234, 240);
+    border-style: dashed solid solid solid;
+    border-width: 1.5px;
+}
+
+.renew_tenant_table td{
+    border: 0px solid black;
+}
+
+.renew_tenant_table input{
+     border: 1.5px solid black;
+    border-radius: 20px;
+    font-family: 'kurd';
+    font-size: 18px;
+    text-align: center;
+    margin: 5px;
+    width: 20vw;
+    cursor: pointer;
+}
+
+
+
+.renew_tenant_table input:hover {
+    background-color: #feffed;
+    border-color: blue;
+    cursor: pointer;
+}
+
+.renew_tenant_table input:focus {
+    background-color: #feffed;
+}
+
+
+span {
+    font-family: 'kurd';
+    font-size: 22px;
+    color: darkred;
+}
+
+@keyframes color-change
+{
+    from{color: black;}
+    to {color:rgb(233, 191, 7)}
+}

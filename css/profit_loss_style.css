@@ -1,0 +1,251 @@
+@font-face {
+  font-family: 'kurd'; /* Give your custom font a name */
+  src: url('../font/arial.woff');
+  font-display: block;
+}
+
+body{
+   font-family: 'kurd'; 
+}
+
+.search_container {
+    width:100%;
+    position: sticky;
+    top: 0;
+}
+
+.search_container input[type="text"], input[type="month"], select  {
+    border: 1.5px solid black;
+    border-radius: 15px;
+    transition: border-color 0.3s ease;
+    width: 80%;
+    font-size: 17px;
+    font-family: 'kurd';
+    cursor: pointer;
+    text-align: center;
+    margin: 5px;
+    background-color: #feffde;
+}
+
+.search_container input[type="text"]:hover,.search_container input[type="month"]:hover,   .search-container input[type="text"]:focus {
+    background: white;
+    border: 1.5px solid rgb(107,160,249);
+    border-radius: 15px;
+    transition: 0.3s;
+    box-shadow: 0px 0px 10px 1px rgba(0,0,0,0.2);
+}
+
+
+.search_container input[type="submit"] {
+    font-family: 'kurd';
+    font-weight: normal;
+    font-size: 22px;
+    text-decoration: none;
+    background-color: rgb(236, 234, 240);
+    color: darkgreen;
+    border: 1.5px solid rgb(107,160,249);
+    border-radius: 15px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    width: 150px;
+}
+
+
+.search_table_input a{
+    font-family: 'kurd';
+    font-weight: normal;
+    font-size: 22px;
+    text-decoration: none;
+    background-color: rgb(236, 234, 240);
+    color: red;
+    border: 1.5px solid rgb(107,160,249);
+    border-radius: 15px;
+    cursor: pointer;
+    padding: 5px 15px;
+    transition: background-color 0.3s ease;
+}
+
+.search_table_input a:hover{
+    background: white;
+    color: green;
+    border: 1px solid rgb(107,160,249);
+    border-radius: 15px;
+    transition: 0.3s;
+    box-shadow: 0px 0px 10px 1px rgba(0,0,0,0.2);
+}
+        
+.search_container input[type="submit"]:hover{
+    background: white;
+    color: green;
+    border: 1.5px solid rgb(107,160,249);
+    border-radius: 15px;
+    transition: 0.3s;
+    box-shadow: 0px 0px 10px 1px rgba(0,0,0,0.2);
+}
+
+.back_button:hover{
+    background: white;
+    color: green;
+    border: 1.5px solid rgb(107,160,249);
+    border-radius: 15px;
+    transition: 0.3s;
+    box-shadow: 0px 0px 10px 1px rgba(0,0,0,0.2);
+}
+
+.save_button:hover{
+    background: white;
+    color: green;
+    border: 1.5px solid rgb(107,160,249);
+    border-radius: 15px;
+    transition: 0.3s;
+    box-shadow: 0px 0px 10px 1px rgba(0,0,0,0.2);
+}
+
+
+.search_container table{
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+    color: rgb(107,160,249);;
+    border: 1.5px solid rgb(107,160,249);
+    font-size: 19px;
+    font-weight: bold;
+    font-family: 'kurd';
+    text-align: center;
+}
+
+.search_container td{
+     width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+    color: black;
+    background: rgb(236, 234, 240);
+    border: 1.5px solid rgb(107,160,249);
+    font-size: 19px;
+    font-weight: bold;
+    font-family: 'kurd';
+    text-align: center;
+}
+
+
+.search_container form{
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+    color: black;
+    font-size: 19px;
+    font-weight: bold;
+    font-family: 'kurd';
+    text-align: center;
+}
+
+
+
+tr{
+    border: 2px solid black;
+    
+}
+
+.search_table_result_header{
+    font-size: 22px;
+    font-family: 'kurd';
+    color: black;
+    text-align: right;
+    margin: 10px auto;
+    border: 2px solid blue;
+    border-radius: 20px;
+}
+
+.search_table_result_header td{
+    text-align: center;
+}
+
+.user_search_table_result table{
+    text-align: center;
+    border: 1px solid black;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+.user_search_table_result td{
+    font-size: 12px;
+    font-family: 'kurd';
+    border: 1px solid black;
+    
+}
+
+.user_search_table_result th {
+    background-color: #f2f2f2;
+    white-space: nowrap;
+    overflow: auto;
+    text-align: center;
+    font-size: 15px;
+    border: 1px solid black;
+    font-family: 'kurd';
+    width: 100vw;
+}
+
+.user_search_result_p {
+    font-size: 22px;
+    font-family: 'kurd';
+    text-align: center;
+    border: 1px solid rgb(107,160,249);
+    border-radius: 25px;
+    color: darkred;
+    background-color: rgb(236, 234, 240);;
+}
+
+
+.search_table_result thead th {
+    position: sticky;
+    top: 0;
+    background-color: #f9f9f9;
+    
+  }
+  
+.totalcommission{
+    font-weight: bold;
+    font-size: 27px;
+    padding: 10px;
+    color: black;
+    background-color: lightgrey;
+}
+
+.totalexpenses{
+    font-weight: bold;
+    font-size: 27px;
+    padding: 10px;
+    color: black;
+    background-color: lightgrey;
+}
+
+.netamountUSD{
+    font-weight: bold;
+    font-size: 27px;
+    padding: 10px;
+    color: black;
+    background-color: lightgrey;
+}
+
+
+
+  
+@media print {
+ 
+.search_container{
+    display: none;
+}
+
+
+.contract_show{
+    border: 0px solid black;
+}
+    
+
+.user_search_table_result tr {
+    page-break-inside: avoid;
+}
+}
+
+
+

@@ -1,0 +1,96 @@
+@font-face {
+  font-family: 'kurd'; /* Give your custom font a name */
+  src: url('../font/arial.woff');
+  font-display: block;
+}
+
+body{
+   font-family: 'kurd'; 
+}
+
+.navbar {
+  font-family: 'kurd';
+  font-size: 22px;
+  background: rgb(236, 234, 240);
+  border-style: solid;
+  border-width: 1.5px 1.5px 1.5px 1.5px;
+  border-radius: 15px 15px 0px 0px ;
+  border-color: rgb(107,160,249);
+  list-style: none;
+  margin: auto;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 20px;
+  position: sticky;
+  top: 0;
+}
+
+.navbar a{
+    font-size: 22px;
+    font-family: 'kurd';
+    text-decoration: none;
+    border: 1px solid rgb(107,160,249);
+    border-radius:15px;
+    padding: 15px 15px 15px 15px ;
+    width: 200px;
+    color: black;
+    box-sizing: border-box;
+    transition: background 0.2s , color 0.2s;
+}
+
+a:hover {
+    background: white;
+    color: green;
+    border: 1px solid rgb(107,160,249);
+    border-radius: 15px;
+    transition: 0.3s;
+    box-shadow: 0px 0px 10px 1px rgba(0,0,0,0.2);
+}
+
+
+.span_number{
+    font-family: 'kurd';
+    font-size: 22px;
+    font-weight: normal;
+}
+
+.error_message {
+    font-size: 22px;
+    font-family: 'kurd';
+    text-align: center;
+    border: 1px solid rgb(107,160,249);
+    border-radius: 25px;
+    color: darkred;
+    background-color: rgb(236, 234, 240);;
+    padding: 10px;
+}
+
+.success_message {
+    font-size: 22px;
+    font-family: 'kurd';
+    text-align: center;
+    border: 1px solid rgb(107,160,249);
+    border-radius: 25px;
+    color: darkgreen;
+    background-color: rgb(236, 234, 240);;
+    padding: 10px;
+}
+
+.reset-password-button {
+    /* Add your styles here */
+    display: block;
+    margin: auto;
+    padding: 10px 20px; /* Adjust the padding as needed */
+    background-color: #3498db; /* Add your desired background color */
+    color: #fff; /* Add your desired text color */
+    border: none;
+    border-radius: 5px; /* Add border radius for a rounded look */
+    cursor: pointer;
+    font-size: 12px;
+    font-family: 'kurd';
+}
+
+.reset-password-button:hover {
+    background-color: #2980b9; /* Change the background color on hover */
+}
